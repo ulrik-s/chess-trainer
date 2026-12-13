@@ -14,7 +14,7 @@ readme = "../../README.md"
 
 [dependencies]
 cozy-chess = "=0.3.4"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 
 [lints]
 workspace = true
